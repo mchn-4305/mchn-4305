@@ -1,4 +1,4 @@
-## Hi! I'm Micah
+## Hi! I'm Micah!
 
 Computer Science and Accounting Student at Cal Poly SLO
 I am interested in using machine learning for financial analysis
